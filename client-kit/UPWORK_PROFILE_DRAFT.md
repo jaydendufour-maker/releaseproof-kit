@@ -28,6 +28,9 @@ Typical delivery includes:
 I work from written scope, prefer local/staging environments, use synthetic test
 data and never ask you to send passwords or production secrets in chat.
 
+My workflow is asynchronous and documented. Scope, progress and handoff are
+handled through Upwork messages; no video or phone calls are required.
+
 This is secure QA and regression protection, not a compliance certificate or a
 claim that software can be made “100% secure.”
 

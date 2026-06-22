@@ -21,6 +21,8 @@ Jayden must:
    $0.99 per withdrawal.
 7. Keep all Upwork-originated communication and payment on Upwork. Never request
    USDC from a lead found there.
+8. Decline jobs that require Zoom/video/phone interviews. Text-only Upwork
+   “interviews” are acceptable because they are ordinary written scope questions.
 
 ## Secondary channel — LaborX
 

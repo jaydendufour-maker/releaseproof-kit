@@ -14,6 +14,9 @@ PR and demonstrate that a deliberately unsafe policy is blocked by the gate.
 I will not request passwords or live customer data. Before testing, we will
 document the exact authorized repository/project and prohibited actions.
 
+I work asynchronously: scope, progress and delivery stay documented in Upwork
+messages. No video or phone interview is required.
+
 Relevant proof: my sanitized demo runs 11 role/tenant tests and catches an
 injected cross-tenant leak automatically.
 
