@@ -1,0 +1,26 @@
+{
+  "name": "releaseproof-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local demo and delivery kit for installing release-blocking Supabase, auth, payment and secret regression tests.",
+  "scripts": {
+    "test": "npm run test:unit",
+    "test:unit": "node --experimental-strip-types --test tests/*.test.ts",
+    "test:db": "supabase test db",
+    "gate": "npm run test:unit && npm run test:db",
+    "demo:regression": "bash scripts/prove-regression.sh",
+    "check": "npm run test:unit"
+  },
+  "dependencies": {
+    "stripe": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "supabase": "2.107.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

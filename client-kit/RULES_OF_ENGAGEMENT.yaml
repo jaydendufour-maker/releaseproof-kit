@@ -1,0 +1,54 @@
+engagement:
+  id: REPLACE_ME
+  customer_legal_name: REPLACE_ME
+  asset_owner: REPLACE_ME
+  approver_name: REPLACE_ME
+  approver_email: REPLACE_ME
+  valid_from_utc: REPLACE_ME
+  valid_until_utc: REPLACE_ME
+
+targets:
+  repositories:
+    - REPLACE_WITH_EXACT_REPOSITORY_URL
+  domains: []
+  supabase_project_refs: []
+  environments:
+    - local
+    - staging
+
+allowed_actions:
+  - source_review
+  - local_database_tests
+  - staging_authenticated_negative_tests
+  - read_only_production_configuration_review
+  - pull_request_with_customer_review
+
+prohibited_actions:
+  - denial_of_service
+  - request_flooding
+  - destructive_production_writes
+  - social_engineering
+  - credential_bruteforce
+  - testing_unlisted_assets
+  - accessing_real_customer_records
+
+safety:
+  max_requests_per_second: 2
+  test_accounts_only: true
+  synthetic_data_only: true
+  stop_on_unexpected_real_data: true
+  stop_on_customer_request: true
+  emergency_contact: REPLACE_ME
+
+credentials:
+  passwords_in_chat_allowed: false
+  live_secrets_shared_with_provider: false
+  customer_managed_ci_secrets_only: true
+  revoke_temporary_access_after_delivery: true
+
+approval:
+  statement: >-
+    I confirm that I own or am authorized to approve testing of every listed
+    asset and authorize only the actions and window defined above.
+  signed_by: REPLACE_ME
+  signed_at_utc: REPLACE_ME
