@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">ReleaseProof controlled regression case study</title>
+  <desc id="desc">A safe Supabase role matrix passes eleven tests and an intentionally unsafe cross-tenant policy is blocked.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07100e"/><stop offset="1" stop-color="#12382d"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="32" fill="url(#bg)"/>
+  <text x="70" y="90" fill="#53e8a5" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">CONTROLLED REGRESSION PROOF</text>
+  <text x="70" y="170" fill="#f2f7f4" font-family="Arial, sans-serif" font-size="58" font-weight="800">Cross-tenant leaks blocked</text>
+  <text x="70" y="215" fill="#99aea7" font-family="Arial, sans-serif" font-size="24">Executable Supabase tests installed in the repository — not a PDF score.</text>
+
+  <rect x="70" y="285" width="500" height="345" rx="22" fill="#0d1916" stroke="#24473d" stroke-width="2"/>
+  <text x="105" y="335" fill="#53e8a5" font-family="monospace" font-size="19" font-weight="700">SAFE POLICY · PASS</text>
+  <text x="105" y="435" fill="#f2f7f4" font-family="Arial, sans-serif" font-size="82" font-weight="800">11 / 11</text>
+  <text x="105" y="490" fill="#99aea7" font-family="Arial, sans-serif" font-size="22">Owner · Editor · Viewer · Outsider</text>
+  <text x="105" y="530" fill="#99aea7" font-family="Arial, sans-serif" font-size="22">Tenant A cannot read or write Tenant B</text>
+  <text x="105" y="570" fill="#99aea7" font-family="Arial, sans-serif" font-size="22">Payment event table denied to clients</text>
+
+  <rect x="630" y="285" width="500" height="345" rx="22" fill="#0d1916" stroke="#5b3030" stroke-width="2"/>
+  <text x="665" y="335" fill="#ff7272" font-family="monospace" font-size="19" font-weight="700">KNOWN LEAK · RELEASE BLOCKED</text>
+  <text x="665" y="435" fill="#f2f7f4" font-family="Arial, sans-serif" font-size="82" font-weight="800">2 failed</text>
+  <text x="665" y="490" fill="#99aea7" font-family="Arial, sans-serif" font-size="22">Deliberate policy: using (true)</text>
+  <text x="665" y="530" fill="#ff9d9d" font-family="Arial, sans-serif" font-size="22">✕ Tenant A sees Tenant B</text>
+  <text x="665" y="570" fill="#ff9d9d" font-family="Arial, sans-serif" font-size="22">✕ Outsider sees tenant documents</text>
+
+  <path d="M400 685h400" stroke="#24473d" stroke-width="2"/>
+  <text x="600" y="730" fill="#c5d5cf" text-anchor="middle" font-family="Arial, sans-serif" font-size="22">Safe branch green → inject regression → gate turns red → restore green</text>
+</svg>

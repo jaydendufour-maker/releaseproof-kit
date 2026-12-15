@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Project-specific Supabase, auth and payment regression tests installed directly in your repository." />
+    <title>Release-blocking tests for Supabase apps</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <nav><span class="brand">ReleaseProof <small>working name</small></span><a href="#pilot">Pilot scope</a></nav>
+      <section class="hero">
+        <p class="eyebrow">Secure QA for AI-built Supabase apps</p>
+        <h1>Don't ship another cross-tenant leak.</h1>
+        <p class="lead">I install tests in your repository that block a release when RLS, auth or payment rules regress. You keep the code.</p>
+        <a class="button" href="#proof">See the proof</a>
+      </section>
+
+      <section id="proof" class="proof grid">
+        <article><span class="status green">SAFE POLICY · PASS</span><strong>11/11</strong><p>Tenant, role, anonymous and payment-event checks.</p></article>
+        <article><span class="status red">KNOWN LEAK · BLOCKED</span><strong>2 failed</strong><p>An intentional <code>using (true)</code> policy exposes Tenant B and immediately turns the gate red.</p></article>
+      </section>
+
+      <section>
+        <p class="eyebrow">Not a PDF scanner</p>
+        <h2>The protection stays in your repo.</h2>
+        <div class="grid three">
+          <article><h3>Access matrix</h3><p>Positive and negative CRUD tests for real roles across two tenants.</p></article>
+          <article><h3>Payment safety</h3><p>Webhook signatures, duplicate delivery and retry behavior tested.</p></article>
+          <article><h3>Release gate</h3><p>GitHub Actions runs from a clean checkout before code can merge.</p></article>
+        </div>
+      </section>
+
+      <section id="pilot" class="pilot">
+        <div><p class="eyebrow">First two portfolio clients</p><h2>$149 fixed pilot</h2></div>
+        <ul>
+          <li>One existing repository</li>
+          <li>Three sensitive business rules</li>
+          <li>One focused fix PR</li>
+          <li>Controlled regression demonstration</li>
+          <li>Seven-day test warranty</li>
+        </ul>
+        <p class="fine">Written authorization and local/staging access required. No destructive production testing. This is not certification or a guarantee of complete security.</p>
+      </section>
+    </main>
+  </body>
+</html>
